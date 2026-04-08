@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>firebase</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+   
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-6 offset-md-3 mb-4">
+                <div class="card">
+                <div class="card-body">
+                <form id="postForm">
+                    <div class="form-group">
+                        <label for="title">Title</label>
+                        <input type="text" class="form-control" id="title">
+                    </div>
+                    <div class="form-group">
+                        <label for="content">Content</label>
+                        <textarea rows="4" class="form-control" id="content"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="userId">user Id</label>
+                        <select class="form-control" id="userId">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+
+
+
+                        </select>
+                    </div>
+                    <button type="submit" id="Addbtn" class="btn btn-sm btn-block bg-primary">Add post</button>
+                     <button type="button" id="updatebtn" class="btn btn-sm btn-block bg-primary d-none">Update post</button>
+
+
+                </form>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="postContainer">
+            <div class="col-md-4" id="123">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Title</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="m-0">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Recusandae unde corporis aspernatur natus commodi voluptatum?</p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-between">
+                        <button onclick="onEdit(this)" class="btn btn-sm bg-primary">Edit</button>
+                        <button onclick="onRemove(this)" class="btn btn-sm bg-danger">Remove</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+<div class="spinner d-none" id="spinner">
+    <div class="spinner-border" role="status">
+  <span class="sr-only">Loading...</span>
+</div> 
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
